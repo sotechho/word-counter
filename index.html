@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="A simple, private word counter. See your word and character counts as you write."
+    />
+    <title>Word Counter — A little clarity for your words</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="Word Counter home">
+        <span class="brand-mark" aria-hidden="true">w.</span>
+        <span>wordcounter</span>
+      </a>
+      <span class="privacy-note">
+        <svg aria-hidden="true" viewBox="0 0 20 20" fill="none">
+          <path
+            d="M10 2.5 4 5v4.7c0 3.8 2.6 6.4 6 7.8 3.4-1.4 6-4 6-7.8V5l-6-2.5Z"
+            stroke="currentColor"
+            stroke-width="1.5"
+            stroke-linejoin="round"
+          />
+          <path
+            d="m7.5 10 1.7 1.7 3.4-3.5"
+            stroke="currentColor"
+            stroke-width="1.5"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        </svg>
+        Your words stay yours
+      </span>
+    </header>
+
+    <main>
+      <section class="intro" aria-labelledby="page-title">
+        <p class="eyebrow"><span></span> A FREE WRITING TOOL</p>
+        <h1 id="page-title">Make every<br /><span>word count.</span></h1>
+        <p class="intro-copy">
+          A little clarity for whatever you’re writing.<br class="desktop-break" />
+          Paste or start typing to see your stats.
+        </p>
+      </section>
+
+      <section class="workspace" aria-label="Word counter">
+        <div class="editor-topline">
+          <label for="writing-area">Your text</label>
+          <div class="editor-actions">
+            <button class="text-button" id="sample-button" type="button">Try an example</button>
+            <span class="action-divider" aria-hidden="true"></span>
+            <button class="text-button" id="clear-button" type="button" disabled>Clear</button>
+          </div>
+        </div>
+
+        <textarea
+          id="writing-area"
+          placeholder="Start writing or paste your text here..."
+          spellcheck="true"
+          aria-describedby="editor-hint"
+        ></textarea>
+
+        <div class="editor-footer">
+          <span id="editor-hint">Your text is processed right here in your browser.</span>
+          <button class="copy-button" id="copy-button" type="button" disabled>
+            <svg aria-hidden="true" viewBox="0 0 20 20" fill="none">
+              <rect x="7" y="6" width="9" height="11" rx="1.5" stroke="currentColor" stroke-width="1.5" />
+              <path d="M13 6V4.5A1.5 1.5 0 0 0 11.5 3h-7A1.5 1.5 0 0 0 3 4.5v9A1.5 1.5 0 0 0 4.5 15H7" stroke="currentColor" stroke-width="1.5" />
+            </svg>
+            <span>Copy text</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="stats" aria-label="Text statistics" aria-live="polite">
+        <article class="stat-card stat-card-primary">
+          <div class="stat-heading">
+            <span>Words</span>
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none">
+              <path d="M4 6h16M4 10h16M4 14h10M4 18h7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+            </svg>
+          </div>
+          <p class="stat-value" id="word-count">0</p>
+          <p class="stat-caption">words in your text</p>
+        </article>
+        <article class="stat-card">
+          <div class="stat-heading">
+            <span>Characters</span>
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none">
+              <path d="M5 5h14M12 5v14M7 19h10" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+            </svg>
+          </div>
+          <p class="stat-value" id="character-count">0</p>
+          <p class="stat-caption">including spaces</p>
+        </article>
+        <article class="stat-card">
+          <div class="stat-heading">
+            <span>Sentences</span>
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none">
+              <path d="M5 7h14M5 12h14M5 17h8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+              <circle cx="18" cy="17" r="1" fill="currentColor" />
+            </svg>
+          </div>
+          <p class="stat-value" id="sentence-count">0</p>
+          <p class="stat-caption">sentences written</p>
+        </article>
+        <article class="stat-card">
+          <div class="stat-heading">
+            <span>Reading time</span>
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none">
+              <circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.7" />
+              <path d="M12 7v5l3 2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <p class="stat-value" id="reading-time">0 <span>min</span></p>
+          <p class="stat-caption">at 200 words per minute</p>
+        </article>
+      </section>
+
+      <p class="footnote">No sign-up. No saving. Just you and your words.</p>
+      <p class="visually-hidden" id="action-status" role="status" aria-live="polite"></p>
+    </main>
+  </body>
+</html>
