@@ -2,7 +2,7 @@ const writingArea = document.querySelector("#writing-area");
 const wordCount = document.querySelector("#word-count");
 const characterCount = document.querySelector("#character-count");
 const sentenceCount = document.querySelector("#sentence-count");
-const readingTime = document.querySelector("#reading-time");
+const readingTimeValue = document.querySelector("#reading-time-value");
 const clearButton = document.querySelector("#clear-button");
 const sampleButton = document.querySelector("#sample-button");
 const copyButton = document.querySelector("#copy-button");
@@ -32,7 +32,7 @@ function updateCounts() {
   wordCount.textContent = words.toLocaleString();
   characterCount.textContent = text.length.toLocaleString();
   sentenceCount.textContent = sentences.toLocaleString();
-  readingTime.innerHTML = `${Math.ceil(words / 200)} <span>min</span>`;
+  readingTimeValue.textContent = Math.ceil(words / 200).toLocaleString();
   clearButton.disabled = text.length === 0;
   copyButton.disabled = text.length === 0;
 }

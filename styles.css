@@ -1,8 +1,6 @@
-@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap");
-
 :root {
   color-scheme: light;
-  font-family: "DM Sans", sans-serif;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   color: #19241d;
   background: #f7f8f5;
   font-synthesis: none;
@@ -53,7 +51,7 @@ button {
   align-items: center;
   gap: 10px;
   color: var(--ink);
-  font-family: "Manrope", sans-serif;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font-size: 15px;
   font-weight: 800;
   letter-spacing: -0.5px;
@@ -121,7 +119,7 @@ main {
 h1 {
   margin: 0;
   color: var(--ink);
-  font-family: "Manrope", sans-serif;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font-size: clamp(42px, 7vw, 58px);
   font-weight: 700;
   letter-spacing: -3.2px;
@@ -304,7 +302,7 @@ textarea::placeholder {
 .stat-value {
   margin: 8px 0 2px;
   color: #25342a;
-  font-family: "Manrope", sans-serif;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font-size: 26px;
   font-weight: 700;
   letter-spacing: -1.1px;
@@ -318,7 +316,7 @@ textarea::placeholder {
 
 .stat-value span {
   color: #748077;
-  font-family: "DM Sans", sans-serif;
+  font-family: inherit;
   font-size: 12px;
   font-weight: 500;
   letter-spacing: 0;

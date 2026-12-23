@@ -7,13 +7,15 @@
       name="description"
       content="A simple, private word counter. See your word and character counts as you write."
     />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="theme-color" content="#f7f8f5" />
     <title>Word Counter — A little clarity for your words</title>
     <link rel="stylesheet" href="styles.css" />
     <script src="script.js" defer></script>
   </head>
   <body>
     <header class="site-header">
-      <a class="brand" href="#" aria-label="Word Counter home">
+      <a class="brand" href="./" aria-label="Word Counter home">
         <span class="brand-mark" aria-hidden="true">w.</span>
         <span>wordcounter</span>
       </a>
@@ -116,7 +118,7 @@
               <path d="M12 7v5l3 2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
             </svg>
           </div>
-          <p class="stat-value" id="reading-time">0 <span>min</span></p>
+          <p class="stat-value" id="reading-time"><span id="reading-time-value">0</span> <span>min</span></p>
           <p class="stat-caption">at 200 words per minute</p>
         </article>
       </section>
